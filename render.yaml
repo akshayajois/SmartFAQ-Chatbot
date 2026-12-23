@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: smartfaq-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build:server
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SIMILARITY_THRESHOLD
+        value: "0.22"
+      - key: CORS_ORIGIN
+        sync: false

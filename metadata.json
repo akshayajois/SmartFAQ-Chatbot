@@ -1,0 +1,6 @@
+{
+  "name": "SmartFAQ – AI-Powered FAQ Chatbot",
+  "description": "A full-stack educational FAQ chatbot powered by Natural NLP preprocessing, TF-IDF vectorization, and cosine similarity matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
